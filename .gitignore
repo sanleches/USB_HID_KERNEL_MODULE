@@ -1,0 +1,24 @@
+# Kernel build artifacts
+*.cmd
+*.ko
+*.mod
+*.mod.c
+*.o
+*.order
+*.symvers
+.cache.mk
+.tmp_versions/
+Module.markers
+modules.builtin
+modules.builtin.modinfo
+
+# Editor and tooling files
+.clangd
+.vscode/
+.idea/
+compile_commands.json
+
+# Local test notes and logs
+*.log
+*.swp
+*.swo
